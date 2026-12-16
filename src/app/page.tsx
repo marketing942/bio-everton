@@ -8,9 +8,21 @@ export default function Home() {
   return (
     <div className="flex min-h-dvh flex-col">
       {/* Cabeçalho preto só com a assinatura, como no modelo de referência */}
-      <header className="bg-black px-4 pb-1 pt-2.5 text-center">
-        <h1 className="font-signature text-[40px] leading-none text-white sm:text-[46px]">
+      <header className="bg-black px-4 pb-3 pt-3 text-center">
+        <h1 className="relative inline-block font-signature text-[42px] leading-none text-white sm:text-[50px]">
           {profile.name}
+          {/* risco da rubrica, em dourado, cruzando por baixo do nome */}
+          <svg
+            aria-hidden
+            viewBox="0 0 300 20"
+            preserveAspectRatio="none"
+            className="absolute -bottom-2 left-[4%] h-3 w-[96%] text-[#c9a86a]"
+          >
+            <path
+              d="M2 15 C 70 8, 160 4, 298 2 L 296 6 C 170 8, 80 12, 4 18 Z"
+              fill="currentColor"
+            />
+          </svg>
         </h1>
       </header>
 

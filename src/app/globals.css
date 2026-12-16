@@ -2,7 +2,7 @@
 
 @theme inline {
   --font-sans: var(--font-manrope), system-ui, sans-serif;
-  --font-signature: var(--font-mrs), cursive;
+  --font-signature: var(--font-signature-src), cursive;
   --font-brand: var(--font-marcellus), sans-serif;
 }
 

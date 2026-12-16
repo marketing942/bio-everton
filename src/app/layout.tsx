@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Manrope, Marcellus_SC, Mrs_Saint_Delafield } from "next/font/google";
+import { Manrope, Marcellus_SC, Mr_Dafoe } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { basePath, profile } from "@/data/links";
 import "./globals.css";
@@ -9,8 +9,9 @@ const sans = Manrope({
   subsets: ["latin"],
 });
 
-const signature = Mrs_Saint_Delafield({
-  variable: "--font-mrs",
+/** Assinatura do topo: rubrica a pincel, marcada e inclinada. */
+const signature = Mr_Dafoe({
+  variable: "--font-signature-src",
   subsets: ["latin"],
   weight: "400",
 });

@@ -49,9 +49,11 @@ export type Banner = {
   event: string;
   /** Visual do card: Colégio (papel, azul e amarelo), CPPEM (preto e dourado) ou Domínio Financeiro (verde). */
   theme: "colegio" | "dark" | "financeiro";
-  /** Logo pequena acima do texto. */
+  /** Logo do card. Quadrada: fica ao lado do nome; larga: fica acima dele. */
   logo?: { src: string; alt: string; width: number; height: number };
-  eyebrow: string;
+  /** Nome do produto, grande e em destaque. */
+  brand?: string;
+  eyebrow?: string;
   /** Cada item vira uma linha do título. */
   title: string[];
   text?: string;
@@ -106,36 +108,37 @@ export const banners: Banner[] = [
   {
     event: "colegio_cppem",
     theme: "colegio",
-    logo: { src: `${basePath}/brasao-colegio.png`, alt: "Colégio CPPEM", width: 160, height: 160 },
+    logo: { src: `${basePath}/brasao-colegio.png`, alt: "", width: 160, height: 160 },
+    brand: "Colégio CPPEM",
     // Chamada que está no ar no site do Colégio. Quando as matrículas fecharem, troque aqui.
     eyebrow: "Matrículas 2027 abertas",
     // Os pilares do colégio, como estão no site (colegio.cppem.com.br/sobre).
     title: ["Fé Cristã.", "Disciplina.", "Estabilidade.", "Liberdade."],
     cta: "Conheça o Colégio",
     icon: "arrow",
-    href: utm("https://colegio.cppem.com.br", "colegio"),
+    href: utm("https://contato.colegio.cppem.com.br", "colegio"),
     photos: [`${basePath}/everton-colegio.jpg`],
     photoStyle: "person",
   },
   {
     event: "cppem_concursos",
     theme: "dark",
-    logo: { src: `${basePath}/logo-cppem.png`, alt: "CPPEM Concursos", width: 420, height: 143 },
-    eyebrow: "Concursos policiais",
+    logo: { src: `${basePath}/logo-cppem.png`, alt: "CPPEM", width: 420, height: 143 },
+    brand: "Concursos Policiais",
     title: ["Sua farda começa", "na preparação."],
-    text: "Direção, constância e acompanhamento até a aprovação.",
     cta: "Quero ser aprovado",
     icon: "arrow",
-    href: utm("https://cppem.com.br/plano-de-combate", "concursos"),
+    href: utm("https://contato.cppem.com.br", "concursos"),
     photos: [`${basePath}/everton-concursos.jpg`],
     photoStyle: "person",
   },
   {
     event: "turmas_presenciais",
     theme: "dark",
-    eyebrow: "Presencial · Caruaru-PE",
+    logo: { src: `${basePath}/leao-cppem.png`, alt: "", width: 140, height: 163 },
+    brand: "Presencial",
+    eyebrow: "Caruaru-PE",
     title: ["Estude presencial", "e vista a farda."],
-    text: "Professor na sua frente, turma ao seu lado e rotina até a prova.",
     tags: ["Carreiras Policiais", "PMPE"],
     cta: "Ver turmas",
     icon: "arrow",

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { NetworkIcon } from "@/components/NetworkIcon";
 import { HeroBanner } from "@/components/HeroBanner";
 import { PhotoBanner } from "@/components/PhotoBanner";
@@ -60,15 +61,14 @@ export default function Home() {
             </TrackedLink>
           ))}
         </nav>
-        <div className="mt-10 flex items-center justify-center gap-3">
-          <span className="text-[11px] font-semibold uppercase tracking-[0.35em] text-white/70">
-            Grupo
-          </span>
-          <span aria-hidden className="h-8 w-px bg-white/30" />
-          <span className="font-brand text-[30px] leading-none tracking-[0.02em] text-white [-webkit-text-stroke:0.6px_white]">
-            {group.name}
-          </span>
-        </div>
+        <Image
+          src={group.logo}
+          alt={`${group.name}: educação, tecnologia, inovação`}
+          width={group.logoWidth}
+          height={group.logoHeight}
+          sizes="230px"
+          className="mx-auto mt-10 h-auto w-[230px]"
+        />
         <p className="mt-5 text-xs text-white/45">
           © {group.name} · Todos os direitos reservados
         </p>

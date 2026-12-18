@@ -180,9 +180,12 @@ export const banners: Banner[] = [
   },
 ];
 
-/** Assinatura do grupo no rodapé. */
+/** Assinatura do grupo no rodapé (logo branca com fundo transparente). */
 export const group = {
-  name: "CPPEM",
+  name: "Grupo Mota",
+  logo: `${basePath}/grupo-mota.png`,
+  logoWidth: 873,
+  logoHeight: 225,
 };
 
 /**
